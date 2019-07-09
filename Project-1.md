@@ -40,4 +40,5 @@ You can -
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - This is an example, [Image Classifier on Webcam](https://yining1023.github.io/ml4w-homework/week1/), This is Image Classifier on Webcam... read more description [here](https://github.com/yining1023/ml4w-homework)
+- Alsino Skowronnek, [Shit AI At Critics Say...](https://alsino.github.io/schoolofmaa_code/myMobileNet_upload/), see short [project description](https://github.com/alsino/schoolofmaa_code/tree/master/myMobileNet_upload)
 
