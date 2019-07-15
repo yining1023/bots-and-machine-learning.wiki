@@ -7,7 +7,7 @@ The final assignment could be any creative project that builds off of or is insp
 
 ## Some suggestions:
 - Start with a simple idea, do some experiments with it, and then add more features to it. Keeping things simple and small in scope is a plus. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.
-- If you get stuck on the code or other technical issues, ask for help in advance from residents and teachers.
+- If you get stuck on the code or other technical issues, ask for help in advance from teachers.
 - If your project involves training a model, leave some extra time for collecting the data and training.
 - Leave some time for documentation. The live demo doesn't always work, you could record a video and make some screenshots in case the demo breaks at the last minute.
 
